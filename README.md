@@ -284,13 +284,6 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
 - Reinforcement learning
 - Agent-skill ecosystems
 
-**Recent GitHub Activity** *(last 7 days)*
-
-<p align="center">
-  <img src="https://img.shields.io/badge/PRs-2-7C3AED?style=flat-square&logo=github&logoColor=white" alt="2 PRs" />
-  <a href="https://github.com/learnerforge/Anime-AI"><img src="https://img.shields.io/badge/Anime-AI-0%20stars-A78BFA?style=flat-square&logo=github&logoColor=white" alt="Anime-AI" /></a>
-</p>
-
 **Open To**
 
 <p align="center">
@@ -300,7 +293,7 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
   <img src="https://img.shields.io/badge/Open-source%20contributions-A78BFA?style=flat-square" alt="Open-source contributions" />
 </p>
 
-<p align="center"><i>Last updated: 2026-12-16</i></p>
+<p align="center"><i>Last updated: 2026-12-17</i></p>
 
 <!-- LIVE_ACTIVITY_END -->
 
