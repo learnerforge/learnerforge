@@ -287,7 +287,6 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
 **Recent GitHub Activity** *(last 7 days)*
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PRs-3-7C3AED?style=flat-square&logo=github&logoColor=white" alt="3 PRs" />
 </p>
 
 **Open To**
@@ -299,7 +298,7 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
   <img src="https://img.shields.io/badge/Open-source%20contributions-A78BFA?style=flat-square" alt="Open-source contributions" />
 </p>
 
-<p align="center"><i>Last updated: 2026-12-19</i></p>
+<p align="center"><i>Last updated: 2026-12-20</i></p>
 
 <!-- LIVE_ACTIVITY_END -->
 
