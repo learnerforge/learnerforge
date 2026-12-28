@@ -22,7 +22,7 @@ async function fetchJson(url, options = {}) {
   const response = await fetchImpl(url, {
     headers: {
       Accept: "application/vnd.github+json",
-      "User-Agent": "learnerforge-profile-automation/2.0",
+      "User-Agent": "learnerforge-profile-automation/3.0",
       ...(options.token ? { Authorization: "Bearer " + options.token } : {}),
     },
     signal: AbortSignal.timeout(options.timeoutMs || 10000),
@@ -77,51 +77,40 @@ async function getRecentActivity(options = {}) {
   };
 }
 
-function badge(label, value, color, logo = "github") {
-  const safeLabel = encodeURIComponent(label).replace(/-/g, "--");
-  const safeValue = encodeURIComponent(String(value)).replace(/-/g, "--");
-  const alt = (label + " " + value).replace(/[&<>"']/g, "");
-  return '<img src="https://img.shields.io/badge/' + safeLabel + "-" + safeValue + "-" + color + '?style=flat-square&logo=' + logo + '&logoColor=white" alt="' + alt + '" />';
-}
-
 function generateSection(activity, stats, now = new Date()) {
-  const lines = ["## Live Activity", ""];
-  if (activity.focus_roles.length) {
-    lines.push("**Target Roles**", "", '<p align="center">');
-    for (const role of activity.focus_roles) lines.push("  " + badge(role, "", "7C3AED", "target"));
-    lines.push("</p>", "");
-  }
-  for (const [heading, key] of [["Currently Learning", "learning"], ["Building", "building"], ["Exploring", "exploring"]]) {
+  const lines = ["## Current activity", ""];
+  for (const [heading, key] of [["Learning", "learning"], ["Building", "building"], ["Exploring", "exploring"]]) {
     if (activity[key].length) {
       lines.push("**" + heading + "**", "");
       for (const item of activity[key]) lines.push("- " + item);
       lines.push("");
     }
   }
-  lines.push("**Recent GitHub Activity** *(last 7 days)*", "");
+
+  lines.push("**Recent GitHub activity** *(last 7 days)*", "");
   if (stats) {
-    lines.push('<p align="center">');
-    lines.push("  " + badge("Push events", stats.pushEvents, "8B5CF6", "git"));
-    lines.push("  " + badge("PRs opened", stats.pullRequestsOpened, "7C3AED"));
-    lines.push("  " + badge("Issues opened", stats.issuesOpened, "6D28D9"));
-    lines.push("</p>", "");
+    lines.push(
+      String(stats.pushEvents) + " push events · " +
+      String(stats.pullRequestsOpened) + " pull requests opened · " +
+      String(stats.issuesOpened) + " issues opened",
+      ""
+    );
     if (stats.recentRepos.length) {
-      lines.push("**Recently updated repositories**", "");
-      for (const repo of stats.recentRepos) {
-        const safeName = repo.name.replace(/[\[\]()]/g, "");
-        if (/^https:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(repo.url)) lines.push("- [" + safeName + "](" + repo.url + ") — " + repo.stars + " stars");
-      }
-      lines.push("");
+      lines.push("Recently updated: " + stats.recentRepos
+        .filter((repo) => /^https:\/\/github\.com\/[^/]+\/[^/]+\/?$/.test(repo.url))
+        .map((repo) => "[" + repo.name.replace(/[\[\]()]/g, "") + "](" + repo.url + ")")
+        .join(" · "), "");
     }
   } else {
-    lines.push("_Live GitHub activity is temporarily unavailable; profile information above remains current._", "");
+    lines.push("_Live GitHub activity is temporarily unavailable; project information above remains current._", "");
   }
+
   if (activity.open_to.length) {
-    lines.push("**Open To**", "");
+    lines.push("**Open to**", "");
     for (const item of activity.open_to) lines.push("- " + item);
     lines.push("");
   }
-  lines.push('<p align="center"><i>Last updated: ' + now.toISOString().slice(0, 10) + "</i></p>", "");
+  lines.push("_Last updated: " + now.toISOString().slice(0, 10) + "_", "");
   return lines.join("\n");
 }
 

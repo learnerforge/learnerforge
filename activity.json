@@ -1,17 +1,18 @@
 {
   "learning": [
-    "AI agents & agent memory",
-    "System design at scale",
-    "Production ML inference"
+    "Probability, statistics and mathematical foundations for GATE DA",
+    "Machine-learning fundamentals and model evaluation",
+    "Reliable software architecture and testing"
   ],
   "building": [
-    "PathForge AI — hosting + open-source release",
-    "Remote_Mouse — daily shipping"
+    "ANIME-MIND — image and video enhancement pipeline",
+    "OPP-Track — student opportunity data pipeline",
+    "URGitHub — safety-first Git repository automation"
   ],
   "exploring": [
-    "RAG pipelines",
-    "Reinforcement learning",
-    "Agent-skill ecosystems"
+    "Reproducible inference and computer vision",
+    "Data quality, classification and pipeline reliability",
+    "Developer tooling and trustworthy automation"
   ],
   "open_to": [
     "AI / ML internships",
@@ -20,8 +21,8 @@
     "Open-source contributions"
   ],
   "focus_roles": [
-    "ML Engineer",
-    "Data Scientist",
-    "Data Analyst"
+    "AI / ML Engineering",
+    "Data Science",
+    "Software Engineering"
   ]
 }
