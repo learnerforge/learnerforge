@@ -1,0 +1,40 @@
+name: Profile automation checks
+
+on:
+  push:
+    branches: [main, "engineering/**"]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile-automation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Validate activity configuration
+        run: node -e "const {validateActivity}=require('./scripts/update-activity'); validateActivity(require('./activity.json'));"
+
+      - name: Run profile automation tests
+        run: node --test tests/*.test.js
+
+      - name: Check snake generator syntax
+        run: node --check scripts/generate-snake.js
+
+      - name: Check activity generator syntax
+        run: node --check scripts/update-activity.js
