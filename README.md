@@ -33,7 +33,38 @@ I build useful software around real problems — from AI/ML experiments and data
 <!-- LIVE_ACTIVITY_START -->
 ## Current activity
 
-Live GitHub activity is refreshed automatically.
+**Learning**
+
+- Probability, statistics and mathematical foundations for GATE DA
+- Machine-learning fundamentals and model evaluation
+- Reliable software architecture and testing
+
+**Building**
+
+- ANIME-MIND — image and video enhancement pipeline
+- OPP-Track — student opportunity data pipeline
+- URGitHub — safety-first Git repository automation
+
+**Exploring**
+
+- Reproducible inference and computer vision
+- Data quality, classification and pipeline reliability
+- Developer tooling and trustworthy automation
+
+**Recent GitHub activity** *(last 7 days)*
+
+77 push events · 6 pull requests opened · 0 issues opened
+
+Recently updated: [research-regain-windows](https://github.com/learnerforge/research-regain-windows) · [My-Github-GATE-2027](https://github.com/learnerforge/My-Github-GATE-2027) · [learnerforge](https://github.com/learnerforge/learnerforge)
+
+**Open to**
+
+- AI / ML internships
+- Research collaborations
+- Hackathon teams
+- Open-source contributions
+
+_Last updated: 2026-12-28_
 <!-- LIVE_ACTIVITY_END -->
 
 ---
