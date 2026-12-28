@@ -287,8 +287,7 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
 **Recent GitHub Activity** *(last 7 days)*
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PRs-26-7C3AED?style=flat-square&logo=github&logoColor=white" alt="26 PRs" />
-  <img src="https://img.shields.io/badge/Issues-9-6D28D9?style=flat-square&logo=github&logoColor=white" alt="9 issues" />
+  <img src="https://img.shields.io/badge/PRs-7-7C3AED?style=flat-square&logo=github&logoColor=white" alt="7 PRs" />
   <a href="https://github.com/learnerforge/My-Github-GATE-2027"><img src="https://img.shields.io/badge/My-Github-GATE-2027-0%20stars-A78BFA?style=flat-square&logo=github&logoColor=white" alt="My-Github-GATE-2027" /></a>
   <a href="https://github.com/learnerforge/learnerforge"><img src="https://img.shields.io/badge/learnerforge-1%20stars-A78BFA?style=flat-square&logo=github&logoColor=white" alt="learnerforge" /></a>
   <a href="https://github.com/learnerforge/portfolio-6606"><img src="https://img.shields.io/badge/portfolio-6606-1%20stars-A78BFA?style=flat-square&logo=github&logoColor=white" alt="portfolio-6606" /></a>
@@ -303,7 +302,7 @@ Focus areas: **AI agents · LLM applications · full-stack web · production ML*
   <img src="https://img.shields.io/badge/Open-source%20contributions-A78BFA?style=flat-square" alt="Open-source contributions" />
 </p>
 
-<p align="center"><i>Last updated: 2026-12-27</i></p>
+<p align="center"><i>Last updated: 2026-12-28</i></p>
 
 <!-- LIVE_ACTIVITY_END -->
 
