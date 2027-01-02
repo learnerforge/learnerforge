@@ -60,12 +60,12 @@
 | ANIME-MIND | https://github.com/learnerforge/Anime-AI | Computer vision and image/video enhancement workflows |
 | URGitHub | https://github.com/learnerforge/push-to-github | Safety-first Git repository discovery and synchronization |
 | Portfolio 6606 | https://github.com/learnerforge/portfolio-6606 | Astro/TypeScript portfolio, 3D automotive hero and motion system |
-| Regain | https://github.com/learnerforge/regain-apk | Android digital-wellbeing / focus application |
+| Regain | Private repository (not publicly linked) | Android digital-wellbeing / focus application |
 | GATE DA 2027 | https://github.com/learnerforge/My-Github-GATE-2027 | Syllabus notes and official PYQ mapping |
 | Remote Mouse | https://github.com/learnerforge/Remote_Mouse | Browser-based phone-to-laptop input/media control |
-| PathForge AI | https://github.com/learnerforge/PathForge-AI | AI-assisted career / learning path project; verify current features before detailed claims |
-| AI Repository Analyzer | https://github.com/learnerforge/AI-Repository-Analyzer | Repository analysis project; verify current features before detailed claims |
-| IIITH MIGRAS research | https://github.com/learnerforge/research-paper---IIITH-2027 | GeoKG research workspace |
+| PathForge AI | https://github.com/learnerforge/Roadmaps-generator | AI-assisted career / learning path project; verify current features before detailed claims |
+| AI GitHub Repository Analyzer | https://github.com/learnerforge/AI-GitHub-Repository-Analyzer · https://learnerforge.github.io/AI-GitHub-Repository-Analyzer/ | Repository analysis project and public demo; verify current features before detailed claims |
+| IIITH MIGRAS research | Private workspace (not publicly linked) | GeoKG research workspace; public status summary is in docs/CAREER_AND_RESEARCH.md |
 
 ## Research
 

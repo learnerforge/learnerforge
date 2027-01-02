@@ -30,14 +30,17 @@ jobs:
       - name: Validate activity configuration
         run: node -e "const {validateActivity}=require('./scripts/update-activity'); validateActivity(require('./activity.json'));"
 
+      - name: Validate generated profile assets
+        run: node scripts/generate-profile-assets.js --check
+
       - name: Run profile automation tests
         run: node --test tests/*.test.js
 
       - name: Check profile site JavaScript
         run: node --check site/script.js
 
-      - name: Run profile site checks
-        run: node --test tests/profile-site.test.js
-
       - name: Check activity generator syntax
         run: node --check scripts/update-activity.js
+
+      - name: Check profile asset generator syntax
+        run: node --check scripts/generate-profile-assets.js
