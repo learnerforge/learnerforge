@@ -25,6 +25,8 @@ jobs:
           node-version: "24"
 
       - name: Update activity section
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update-activity.js
 
       - name: Commit changes
