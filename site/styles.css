@@ -137,7 +137,7 @@ button { font: inherit; }
   .wordmark { gap: 8px; font-size: 9px; letter-spacing: .12em; }
   .wordmark-mark { width: 27px; height: 27px; }
   .main-nav { justify-content: center; gap: 12px; font-size: 10px; }
-  .main-nav a:nth-child(3) { display: none; }
+  .main-nav a:nth-child(4), .main-nav a:nth-child(5) { display: none; }
   .theme-toggle { padding: 7px 8px; }
   .theme-label { display: none; }
   .hero { padding-top: 62px; gap: 12px; }
