@@ -139,31 +139,32 @@ I am open to relevant entry-level roles, internships, research collaboration and
 
 **Learning**
 
-- Probability, statistics and mathematical foundations for GATE DA
-- Machine-learning fundamentals and model evaluation
-- Reliable software architecture and testing
+- GATE DA 2027: probability, statistics, linear algebra, calculus, programming, databases, AI and machine learning
+- Machine-learning fundamentals, evaluation and reproducible inference
+- Software architecture, testing, data validation and accessibility
 
 **Building**
 
-- OPP-Track — student opportunity data pipeline
-- ANIME-MIND — computer-vision and media enhancement
-- URGitHub — Git repository automation
-- Portfolio 6606 — structured professional portfolio
+- OPP-Track — opportunity data collection, classification, provenance and search
+- ANIME-MIND — computer-vision and media enhancement workflows
+- URGitHub — safety-first Git repository automation
+- Portfolio 6606 — structured professional profile and accessible interactive frontend
+- GeoKG research — axiom consistency and constraint-guided reranking
 
 **Exploring**
 
-- GeoKG link prediction and spatial consistency
-- Reproducible inference and computer vision
+- Geospatial knowledge graphs and spatial consistency
+- Computer vision, inference and quality evaluation
 - Data quality, classification and pipeline reliability
-- Interactive web performance, accessibility and 3D rendering
+- Frontend performance, accessibility and interactive 3D
 
-**Recent GitHub activity** *(last 7 days; automatically refreshed when GitHub event data is available)*
+**Recent GitHub activity** *(last 7 days)*
 
-_Last activity refresh status is maintained by the repository workflow._
+_Live GitHub activity is temporarily unavailable; project information above remains current._
 
 **Open to**
 
-- Entry-level AI/ML, software engineering and data roles
+- Entry-level AI/ML engineering, software engineering and data roles
 - Internships and research collaborations
 - Open-source contributions
 
