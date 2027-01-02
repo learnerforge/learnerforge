@@ -43,6 +43,7 @@ I build useful software around real problems — from AI/ML experiments and data
 
 **Building**
 
+- portfolio-6606 — interactive Astro/TypeScript portfolio with a 3D automotive hero and scroll-linked motion
 - ANIME-MIND — image and video enhancement pipeline
 - OPP-Track — student opportunity data pipeline
 - URGitHub — safety-first Git repository automation
@@ -52,18 +53,18 @@ I build useful software around real problems — from AI/ML experiments and data
 - Reproducible inference and computer vision
 - Data quality, classification and pipeline reliability
 - Developer tooling and trustworthy automation
+- Interactive web performance, accessibility and 3D rendering
 
 **Recent GitHub activity** *(last 7 days)*
 
-30 push events · 5 pull requests opened · 19 issues opened
+32 push events · 5 pull requests opened · 18 issues opened
 
 Recently updated: [portfolio-6606](https://github.com/learnerforge/portfolio-6606) · [research-regain-windows](https://github.com/learnerforge/research-regain-windows) · [My-Github-GATE-2027](https://github.com/learnerforge/My-Github-GATE-2027)
 
 **Open to**
 
-- AI / ML internships
-- Research collaborations
-- Hackathon teams
+- Entry-level AI/ML, software engineering and data roles
+- Internships and research collaborations
 - Open-source contributions
 
 _Last updated: 2027-01-02_
