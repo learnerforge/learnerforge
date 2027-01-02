@@ -41,3 +41,8 @@ test("the page is responsive and does not depend on third-party widgets", () => 
 test("private project source is not exposed in the public profile", () => {
   assert.doesNotMatch(html, /Regain|regain-apk/);
 });
+
+test("profile links to the current portfolio repository and live site", () => {
+  assert.match(html, /https:\/\/github\.com\/learnerforge\/portfolio-6606/);
+  assert.match(html, /https:\/\/learnerforge\.github\.io\/portfolio-6606\//);
+});
