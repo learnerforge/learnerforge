@@ -4,7 +4,7 @@
 
 I build useful software around real problems — from AI/ML experiments and data pipelines to developer tools and automation. My approach is to understand the problem, validate assumptions, measure results and make systems reliable.
 
-[Interactive profile & project showcase](https://learnerforge.github.io/learnerforge/) · [LinkedIn](https://www.linkedin.com/in/ganesh-bakkera-898a0331b) · [Email](mailto:bakkeraganesh@gmail.com)
+[Portfolio website](https://learnerforge.github.io/portfolio-6606/) · [Interactive profile & project showcase](https://learnerforge.github.io/learnerforge/) · [LinkedIn](https://www.linkedin.com/in/ganesh-bakkera-898a0331b) · [Email](mailto:bakkeraganesh@gmail.com)
 
 ---
 
@@ -15,6 +15,7 @@ I build useful software around real problems — from AI/ML experiments and data
 | [URGitHub](https://github.com/learnerforge/push-to-github) | Safety-first local Git repository discovery, validation and synchronization. | Python · Git automation · Security |
 | [ANIME-MIND](https://github.com/learnerforge/Anime-AI) | Image/video enhancement pipeline with super-resolution, segmentation and quality control. | Computer vision · ONNX |
 | [OPP-Track](https://github.com/learnerforge/OPP-Track) | Student opportunity discovery with a data-quality-first pipeline. | Data engineering · Python |
+| [Portfolio 6606](https://github.com/learnerforge/portfolio-6606) | Interactive engineering portfolio with a scroll-linked visual system and 3D automotive hero. | Astro · TypeScript · GSAP · Three.js |
 | [GATE DA 2027](https://github.com/learnerforge/My-Github-GATE-2027) | Structured syllabus notes, official PYQ mapping and worked solutions. | Statistics · Data science · ML |
 | [Remote Mouse](https://github.com/learnerforge/Remote_Mouse) | Browser-based phone-to-laptop mouse and media controller. | Flask · Socket.IO |
 
@@ -23,6 +24,7 @@ I build useful software around real problems — from AI/ML experiments and data
 - Strengthening probability, statistics and machine-learning foundations.
 - Building reliable AI/ML and data-driven systems.
 - Improving software architecture, testing, reproducibility and developer tooling.
+- Building accessible, responsive interfaces and interactive 3D web experiences.
 
 ## Engineering principles
 
@@ -68,6 +70,4 @@ _Last updated: 2027-01-02_
 <!-- LIVE_ACTIVITY_END -->
 
 ---
-
-**Open to:** AI/ML internships · Research collaboration · Hackathons · Open source
 
