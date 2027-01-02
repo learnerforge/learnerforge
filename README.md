@@ -19,6 +19,22 @@ I build useful software around real problems — from AI/ML experiments and data
 | [GATE DA 2027](https://github.com/learnerforge/My-Github-GATE-2027) | Structured syllabus notes, official PYQ mapping and worked solutions. | Statistics · Data science · ML |
 | [Remote Mouse](https://github.com/learnerforge/Remote_Mouse) | Browser-based phone-to-laptop mouse and media controller. | Flask · Socket.IO |
 
+## Professional experience & verified activity
+
+- **VRITTIFY AI — AI/ML Intern (Remote):** 27 September–27 December 2026. Completed a three-month internship; the experience letter confirms work across product development, research and operations support.
+- **Honeywell Future Skills Edge Program:** Final submission approved and completion notification received on 30 December 2026.
+- **Google Cloud Arcade Build-a-thon — Deploy Your AI Agent:** AI Agent submission verified; 7 Arcade points awarded (6 for agent verification and 1 for verified social sharing).
+- **ISRO Bharatiya Antariksh Hackathon 2026:** Participant certificate issued.
+- **Hacktoberfest Hack Day Hyderabad × Kramer's Community:** Organizer follow-up records attendance on 25 October 2026.
+- **Social Winter of Code (SWOC):** Selected as a contributor; project-level contribution claims will be added when supported by merged PR or commit evidence.
+- **TCS iON — Introduction to Soft Skills, Batch 04:** Completion notification received in October 2024.
+
+**Upcoming:** Approved for IIRS–ISRO Course 197, *Geodata Processing using Python and Machine Learning* (18–29 January 2027).
+
+For the detailed chronology, evidence classifications and items awaiting confirmation, see the [Career & Activity Timeline](https://github.com/learnerforge/portfolio-6606/blob/main/docs/developer-profile/CAREER_AND_ACTIVITY_TIMELINE.md).
+
+---
+
 ## Current focus
 
 - Strengthening probability, statistics and machine-learning foundations.
