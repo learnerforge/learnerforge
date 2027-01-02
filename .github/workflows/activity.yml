@@ -32,5 +32,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --cached --quiet || git commit -m "chore: update live activity section"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update live activity section"
+            # Rebase on the latest main to avoid losing to concurrent profile edits.
+            git pull --rebase origin main
+            git push
+          else
+            echo "No activity changes to commit."
+          fi
