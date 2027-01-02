@@ -42,7 +42,7 @@ test("private project source is not exposed in the public profile", () => {
   assert.doesNotMatch(html, /Regain|regain-apk/);
 });
 
-test("profile links to the current portfolio repository and live site", () => {
+test("profile exposes evidence-labelled experience, research and education", () => {\n  assert.match(html, /id="experience"/);\n  assert.match(html, /VRITTIFY AI/);\n  assert.match(html, /SELECTED CONTRIBUTOR/);\n  assert.match(html, /APPROVED · UPCOMING/);\n  assert.match(html, /id="research"/);\n  assert.match(html, /No publication or acceptance is claimed/);\n  assert.match(html, /Mahatma Gandhi Institute of Technology/);\n});\n\ntest("profile links to the current portfolio repository and live site", () => {
   assert.match(html, /https:\/\/github\.com\/learnerforge\/portfolio-6606/);
   assert.match(html, /https:\/\/learnerforge\.github\.io\/portfolio-6606\//);
 });
