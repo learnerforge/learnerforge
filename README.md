@@ -136,7 +136,9 @@ This is a technology-use inventory, not a claim of expert-level proficiency; ass
 
 **Recent GitHub activity** *(last 7 days)*
 
-_Live GitHub activity is temporarily unavailable; project information above remains current._
+32 push events · 5 pull requests opened · 15 issues opened
+
+Recently updated: [learnerforge](https://github.com/learnerforge/learnerforge) · [portfolio-6606](https://github.com/learnerforge/portfolio-6606) · [research-regain-windows](https://github.com/learnerforge/research-regain-windows)
 
 **Open to**
 
