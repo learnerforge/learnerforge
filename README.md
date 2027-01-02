@@ -53,9 +53,9 @@ I build useful software around real problems — from AI/ML experiments and data
 
 **Recent GitHub activity** *(last 7 days)*
 
-0 push events · 0 pull requests opened · 35 issues opened
+30 push events · 5 pull requests opened · 19 issues opened
 
-Recently updated: [research-regain-windows](https://github.com/learnerforge/research-regain-windows) · [My-Github-GATE-2027](https://github.com/learnerforge/My-Github-GATE-2027) · [learnerforge](https://github.com/learnerforge/learnerforge)
+Recently updated: [portfolio-6606](https://github.com/learnerforge/portfolio-6606) · [research-regain-windows](https://github.com/learnerforge/research-regain-windows) · [My-Github-GATE-2027](https://github.com/learnerforge/My-Github-GATE-2027)
 
 **Open to**
 
@@ -64,7 +64,7 @@ Recently updated: [research-regain-windows](https://github.com/learnerforge/rese
 - Hackathon teams
 - Open-source contributions
 
-_Last updated: 2027-01-01_
+_Last updated: 2027-01-02_
 <!-- LIVE_ACTIVITY_END -->
 
 ---
