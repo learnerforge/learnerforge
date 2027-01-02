@@ -172,6 +172,12 @@ _Last updated: 2027-01-02_
 
 ---
 
+## Profile documentation
+
+- [Profile master record](https://github.com/learnerforge/learnerforge/blob/main/docs/PROFILE_MASTER_RECORD.md) — professional identity, experience, education and public/private boundaries.
+- [Project catalog](https://github.com/learnerforge/learnerforge/blob/main/docs/PROJECT_CATALOG.md) — consistent project descriptions and case-study requirements.
+- [Career and research record](https://github.com/learnerforge/learnerforge/blob/main/docs/CAREER_AND_RESEARCH.md) — evidence-backed milestones, research and GATE preparation.
+
 ## Repository map
 
 - [Portfolio website source](https://github.com/learnerforge/portfolio-6606)
